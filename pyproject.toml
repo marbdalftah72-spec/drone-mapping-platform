@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drone-mapping-platform"
+version = "1.0.0"
+description = "Dependency-free drone survey planning, photogrammetry and mapping platform"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar Abdel Fattah (عمار عبد الفتاح)" }]
+dependencies = []
+
+[project.scripts]
+drone-mapping = "drone_mapping.cli:main"
+
+[tool.setuptools]
+packages = ["drone_mapping"]
