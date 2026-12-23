@@ -39,7 +39,7 @@ Everything runs on the Python standard library only (Python 3.10+).
 ## Quick start
 
 ```bash
-cd project49-drone-mapping-platform
+cd drone-mapping-platform
 python3 -m drone_mapping demo
 python3 -m drone_mapping gsd --altitude 100
 python3 -m drone_mapping plan --lat 30.0 --lon 31.0 --width 400 --height 300 --altitude 80
