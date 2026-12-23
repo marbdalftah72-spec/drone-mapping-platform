@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Drone Mapping Platform</title>
+  <desc id="desc">Quadcopter over a survey grid with flight transects and a mapped route.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07182b"/>
+      <stop offset="0.55" stop-color="#0a2e3f"/>
+      <stop offset="1" stop-color="#0b4f4a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- survey grid -->
+  <g stroke="#ffffff" stroke-opacity="0.10" stroke-width="1">
+    <path d="M0 105H1200M0 210H1200M0 315H1200M0 420H1200M0 525H1200"/>
+    <path d="M150 0V630M300 0V630M450 0V630M600 0V630M750 0V630M900 0V630M1050 0V630"/>
+  </g>
+  <!-- mapped area -->
+  <rect x="690" y="92" width="420" height="330" rx="18" fill="#0ea5a4" fill-opacity="0.10" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="10 8"/>
+  <!-- lawnmower transects -->
+  <path d="M735 145H1065M1065 205H735M735 265H1065M1065 325H735M735 385H1065" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.9"/>
+  <g fill="#e0fdfa">
+    <circle cx="735" cy="145" r="8"/><circle cx="1065" cy="145" r="8"/>
+    <circle cx="735" cy="265" r="8"/><circle cx="1065" cy="265" r="8"/>
+    <circle cx="735" cy="385" r="8"/><circle cx="1065" cy="385" r="8"/>
+  </g>
+  <!-- camera footprint -->
+  <path d="M900 252 L812 422 H988 Z" fill="#38bdf8" fill-opacity="0.14"/>
+  <!-- quadcopter, top view -->
+  <g transform="translate(900 250)">
+    <g stroke="#e2e8f0" stroke-width="14" stroke-linecap="round">
+      <path d="M-34 -34 L-104 -104M34 -34 L104 -104M-34 34 L-104 104M34 34 L104 104"/>
+    </g>
+    <g fill="none" stroke="#7dd3fc" stroke-width="7">
+      <circle cx="-122" cy="-122" r="42"/><circle cx="122" cy="-122" r="42"/>
+      <circle cx="-122" cy="122" r="42"/><circle cx="122" cy="122" r="42"/>
+    </g>
+    <g stroke="#e0f2fe" stroke-width="6" stroke-linecap="round">
+      <path d="M-156 -122H-88M122 -156V-88M88 122H156M-122 88V156"/>
+    </g>
+    <rect x="-58" y="-58" width="116" height="116" rx="28" fill="#0f172a" stroke="#2dd4bf" stroke-width="5"/>
+    <circle r="27" fill="#082f49" stroke="#38bdf8" stroke-width="6"/>
+    <circle r="10" fill="#bae6fd"/>
+  </g>
+  <!-- title block -->
+  <text x="84" y="205" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="700" fill="#f8fafc">Drone Mapping</text>
+  <text x="84" y="285" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="700" fill="#5eead4">Platform</text>
+  <rect x="88" y="322" width="150" height="8" rx="4" fill="url(#accent)"/>
+  <text x="84" y="385" font-family="Segoe UI, Arial, sans-serif" font-size="31" fill="#cbd5e1">Flight planning · Photogrammetry</text>
+  <text x="84" y="432" font-family="Segoe UI, Arial, sans-serif" font-size="31" fill="#cbd5e1">Point clouds · DEM · GIS exports</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600">
+    <rect x="84" y="482" width="178" height="48" rx="24" fill="#0f766e"/>
+    <text x="173" y="514" text-anchor="middle" fill="#ecfdf5">Python 3.10+</text>
+    <rect x="282" y="482" width="232" height="48" rx="24" fill="#075985"/>
+    <text x="398" y="514" text-anchor="middle" fill="#f0f9ff">Standard library</text>
+  </g>
+</svg>
